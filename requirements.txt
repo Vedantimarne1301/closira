@@ -1,0 +1,28 @@
+# Core LLM & Orchestration
+langchain
+langchain-core
+langchain-community
+langchain-groq
+
+# Backend API
+fastapi
+uvicorn
+
+# RAG
+faiss-cpu
+sentence-transformers
+langchain-text-splitters
+tiktoken
+
+# Validation & Structured Outputs
+pydantic
+
+# Environment
+python-dotenv
+
+# UI / Logging
+rich
+colorama
+
+# Optional Observability
+langsmith

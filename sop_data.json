@@ -1,0 +1,157 @@
+{
+  "business": {
+    "name": "Bloom Aesthetics Clinic",
+    "tagline": "Natural beauty, expertly enhanced.",
+    "phone": "+44 20 7946 0958",
+    "email": "hello@bloomaesthetics.co.uk",
+    "website": "www.bloomaesthetics.co.uk",
+    "whatsapp": "+44 7700 900123",
+    "address": "14 Harley Street, London W1G 9PH",
+    "hours": {
+      "monday_to_saturday": "9:00 AM – 7:00 PM",
+      "sunday": "Closed",
+      "bank_holidays": "Closed"
+    }
+  },
+  "services": [
+    {
+      "name": "Botox (Anti-Wrinkle Injections)",
+      "description": "FDA-approved botulinum toxin injections to relax facial muscles and reduce the appearance of fine lines and wrinkles.",
+      "areas_treated": ["Forehead lines", "Frown lines (glabella)", "Crow's feet", "Bunny lines", "Lip flip", "Brow lift", "Neck bands (Nefertiti lift)"],
+      "starting_price": 200,
+      "currency": "GBP",
+      "price_notes": "Price varies by area and number of units required. Multi-area discounts available.",
+      "duration": "15–30 minutes",
+      "downtime": "Minimal. Avoid exercise and lying down for 4 hours post-treatment.",
+      "results_onset": "3–7 days",
+      "results_duration": "3–6 months",
+      "contraindications": "Pregnancy, breastfeeding, certain neuromuscular disorders. Full medical history taken at consultation.",
+      "aftercare": "Avoid touching the area, alcohol, and intense exercise for 24 hours."
+    },
+    {
+      "name": "Dermal Fillers",
+      "description": "Hyaluronic acid-based fillers to restore volume, contour features, and smooth deeper lines.",
+      "areas_treated": ["Lips", "Cheeks", "Nasolabial folds (smile lines)", "Marionette lines", "Jawline", "Chin", "Tear troughs (under-eye)"],
+      "starting_price": 250,
+      "currency": "GBP",
+      "price_notes": "Price depends on area and volume (ml) required. Tear trough and jawline treatments are priced at consultation.",
+      "duration": "30–60 minutes",
+      "downtime": "Mild swelling and bruising possible for 2–5 days.",
+      "results_onset": "Immediate, with final results at 2 weeks",
+      "results_duration": "6–18 months depending on area",
+      "contraindications": "Pregnancy, breastfeeding, active skin infections, blood-thinning medications (consult GP first).",
+      "aftercare": "Avoid makeup for 12 hours, alcohol for 24 hours, and intense exercise for 48 hours."
+    },
+    {
+      "name": "Free Consultation",
+      "description": "A complimentary 20-minute in-person or virtual consultation with one of our qualified practitioners to discuss your aesthetic goals, suitability for treatments, and personalised recommendations.",
+      "price": 0,
+      "duration": "20 minutes",
+      "booking_required": true,
+      "notes": "No obligation. Recommended for all first-time clients. Medical history form sent in advance."
+    },
+    {
+      "name": "Skin Boosters (Profhilo / Juvederm Hydrate)",
+      "description": "Injectable skin hydration treatment to improve skin quality, elasticity, and radiance.",
+      "starting_price": 300,
+      "currency": "GBP",
+      "duration": "30 minutes",
+      "results_duration": "3–6 months",
+      "sessions_recommended": "2 sessions, 4 weeks apart"
+    },
+    {
+      "name": "Anti-Wrinkle Consultation (Nurse-Led)",
+      "description": "Dedicated consultation with our lead aesthetic nurse for complex cases or combination treatment planning.",
+      "price": 50,
+      "currency": "GBP",
+      "notes": "Fee redeemable against treatment on the day."
+    }
+  ],
+  "booking": {
+    "methods": ["WhatsApp (+44 7700 900123)", "Website (www.bloomaesthetics.co.uk/book)", "Phone (+44 20 7946 0958)"],
+    "cancellation_policy": "24-hour notice required to cancel or reschedule. Late cancellations may incur a £25 fee.",
+    "deposit": "A £50 deposit is required to secure appointments for filler treatments.",
+    "confirmation": "Booking confirmation sent via WhatsApp or email within 1 hour.",
+    "new_client_process": "New clients are required to complete a medical history form at least 2 hours before their appointment.",
+    "waitlist": "Waitlist available for peak slots (Friday–Saturday). Ask via WhatsApp."
+  },
+  "team": {
+    "overview": "All treatments are performed by or under the direct supervision of qualified medical professionals (nurses and doctors) with specialist aesthetic training.",
+    "lead_practitioner": "All practitioners are NMC/GMC registered with minimum 2 years aesthetic experience.",
+    "note": "Specific practitioner names and bios are available on the website."
+  },
+  "faqs": [
+    {
+      "question": "Is Botox safe?",
+      "answer": "Botox is FDA-approved and has been used safely for cosmetic purposes for over 20 years. At Bloom, all injections are performed by medically qualified practitioners. A full medical history is reviewed before treatment."
+    },
+    {
+      "question": "Does Botox hurt?",
+      "answer": "Most clients describe the sensation as a brief pinch. A fine needle is used, and a topical numbing cream can be applied beforehand on request."
+    },
+    {
+      "question": "How long does Botox last?",
+      "answer": "Results typically last 3–6 months. First-time clients may find results last closer to 3 months; this often extends with repeat treatments."
+    },
+    {
+      "question": "How long do fillers last?",
+      "answer": "This varies by area. Lip fillers typically last 6–12 months; cheek and jawline fillers can last 12–18 months. Results vary by individual metabolism."
+    },
+    {
+      "question": "Can I get Botox and fillers on the same day?",
+      "answer": "Yes, combination treatments are common at Bloom. This is discussed and planned during your consultation."
+    },
+    {
+      "question": "What is the minimum age for treatment?",
+      "answer": "Clients must be 18 or over for any aesthetic treatment at Bloom Aesthetics Clinic."
+    },
+    {
+      "question": "Do you offer payment plans?",
+      "answer": "We accept cash, all major credit/debit cards, and Klarna (buy now, pay later) for treatments over £150."
+    },
+    {
+      "question": "What should I do if I have a reaction after treatment?",
+      "answer": "Minor redness and swelling are normal. If you experience severe swelling, difficulty breathing, or signs of infection, contact us immediately or go to A&E. Our aftercare team is reachable via WhatsApp for 48 hours post-treatment."
+    }
+  ],
+  "escalation_rules": {
+    "always_escalate": [
+      "Any complaint about a previous treatment outcome",
+      "Medical questions beyond general safety (e.g., drug interactions, specific medical conditions)",
+      "Pricing negotiation or request for discount beyond stated offers",
+      "Request to speak to a specific person or manager",
+      "Reports of adverse reactions or complications",
+      "Legal or data protection queries",
+      "More than 2 consecutive questions the AI cannot answer from the SOP",
+      "Explicit request to speak to a human"
+    ],
+    "sentiment_escalation": "If the customer expresses anger, frustration, distress, or uses aggressive language, immediately offer human handoff.",
+    "handoff_message": "I want to make sure you get the best support. Let me connect you with one of our team members who can help you directly. Someone will be in touch shortly."
+  },
+  "lead_qualification": {
+    "purpose": "Understand the customer needs to route them correctly and personalise follow-up.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What treatment are you interested in, or is there a specific concern you would like to address?",
+        "purpose": "Identify service interest"
+      },
+      {
+        "id": "q2",
+        "question": "Have you had any aesthetic treatments before, or would this be your first time?",
+        "purpose": "Identify new vs returning client"
+      },
+      {
+        "id": "q3",
+        "question": "Are you looking to book in the next week or so, or are you still in the research phase?",
+        "purpose": "Assess purchase intent and urgency"
+      }
+    ]
+  },
+  "policies": {
+    "privacy": "Customer data is processed in accordance with GDPR. Full privacy policy at www.bloomaesthetics.co.uk/privacy.",
+    "refunds": "Treatments are non-refundable once administered. Deposits are refundable with 48-hour notice.",
+    "patch_test": "Not required for Botox or standard fillers. May be required for certain skin treatments.",
+    "photography": "Before/after photos taken for clinical records with patient consent. Not shared without explicit written consent."
+  }
+}

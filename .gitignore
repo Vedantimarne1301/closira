@@ -1,0 +1,50 @@
+# ── Secrets ────────────────────────────────────────────────────
+.env
+
+# ── Python runtime ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ── Virtual environments ────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── sentence-transformers model cache ──────────────────────────
+# Downloaded on first run (~80MB), no need to commit
+.cache/
+models/
+sentence_transformers_cache/
+
+# ── FAISS index (if you add persistence later) ─────────────────
+*.faiss
+*.index
+faiss_index/
+
+# ── Session output files ────────────────────────────────────────
+session_summary.json
+
+# ── LangSmith / LangChain tracing ──────────────────────────────
+.langchain/
+
+# ── OS junk ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Editor / IDE ────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Pytest / coverage ──────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Build / dist ───────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
